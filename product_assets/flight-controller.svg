@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 450">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eaf0f4"/><stop offset="1" stop-color="#d9e5eb"/></linearGradient><linearGradient id="board" x2="1" y2="1"><stop stop-color="#244a39"/><stop offset="1" stop-color="#142b22"/></linearGradient></defs>
+<rect width="720" height="450" rx="24" fill="url(#bg)"/>
+<circle cx="590" cy="85" r="60" fill="#fff" opacity=".42"/><circle cx="120" cy="365" r="86" fill="#fff" opacity=".3"/>
+<g transform="rotate(-8 360 225)"><rect x="190" y="62" width="340" height="326" rx="28" fill="url(#board)" stroke="#56806a" stroke-width="3"/>
+<g fill="#dbe7db"><circle cx="222" cy="94" r="10"/><circle cx="498" cy="94" r="10"/><circle cx="222" cy="356" r="10"/><circle cx="498" cy="356" r="10"/></g>
+<g stroke="#71a68b" stroke-width="4" fill="none" opacity=".8"><path d="M260 130h66v42h46M460 130h-44v42h-30M258 310h76v-42h30M462 310h-46v-42h-30"/><path d="M300 225h-35v-34h-18M420 225h39v34h20"/></g>
+<rect x="320" y="164" width="92" height="112" rx="9" fill="#101a18" stroke="#72917d" stroke-width="3"/><rect x="336" y="180" width="60" height="80" rx="4" fill="#263a31"/><text x="366" y="216" fill="#c7f36b" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">FC</text><text x="366" y="237" fill="#d7e4d9" font-family="Arial,sans-serif" font-size="8" text-anchor="middle">FLIGHT CTRL</text>
+<g fill="#b9c9c0"><rect x="255" y="152" width="34" height="24" rx="4"/><rect x="431" y="152" width="34" height="24" rx="4"/><rect x="255" y="267" width="34" height="24" rx="4"/><rect x="431" y="267" width="34" height="24" rx="4"/></g>
+<g fill="#c7f36b"><circle cx="304" cy="111" r="5"/><circle cx="418" cy="111" r="5"/><circle cx="304" cy="332" r="5"/><circle cx="418" cy="332" r="5"/></g>
+<g fill="#d5b66c"><rect x="326" y="301" width="78" height="18" rx="4"/><rect x="326" y="128" width="78" height="12" rx="4"/></g>
+</g><text x="360" y="420" fill="#35566b" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3" text-anchor="middle">UAV FLIGHT CONTROLLER</text></svg>
